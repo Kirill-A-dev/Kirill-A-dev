@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Kirill
 
-<!--
-**Kirill-A-dev/Kirill-A-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am learning Python, Linux, Git, DevOps, and Application Security.
 
-Here are some ideas to get you started:
+My current goal is to build strong fundamentals and get my first Junior DevOps position.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current focus
+
+* Python fundamentals
+* Linux command line
+* Git and GitHub workflow
+* DevOps basics
+* Application Security fundamentals
+
+## Learning projects
+
+* [python-fundamentals](https://github.com/Kirill-A-dev/python-fundamentals)
+
+## Roadmap
+
+* Build Python fundamentals
+* Practice Linux daily
+* Learn Bash scripting
+* Learn Docker
+* Learn CI/CD basics
+* Study security fundamentals for DevOps and AppSec
+
+## Status
+
+I am currently building my foundation step by step through practical projects.

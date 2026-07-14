@@ -1,31 +1,58 @@
-# Hi, I'm Kirill
+# Привет, я Кирилл
 
-I am learning Python, Linux, Git, DevOps, and Application Security.
+Изучаю Python, Linux, Git, Bash и основы информационной безопасности.
 
-My current goal is to build strong fundamentals and get my first Junior DevOps position.
+Сейчас моя цель — получить прочную техническую базу и выйти на первую стартовую позицию в IT.
 
-## Current focus
+## Текущий фокус
 
-* Python fundamentals
-* Linux command line
-* Git and GitHub workflow
-* DevOps basics
-* Application Security fundamentals
+- основы Python;
+- командная строка Linux;
+- Bash-скрипты;
+- Git и GitHub;
+- тестирование через `pytest`;
+- работа с JSON и логированием;
+- базовая автоматизация;
+- основы безопасности приложений.
 
-## Learning projects
+## Учебные проекты
 
-* [python-fundamentals](https://github.com/Kirill-A-dev/python-fundamentals)
-* [linux-labs](https://github.com/Kirill-A-dev/linux-labs)
+- [python-fundamentals](https://github.com/Kirill-A-dev/python-fundamentals) — изучение Python, CLI-приложение, тесты, JSON, логирование и обработка ошибок;
+- [linux-labs](https://github.com/Kirill-A-dev/linux-labs) — практические лабораторные по Linux, Bash и автоматизации.
 
-## Roadmap
+## Что уже умею
 
-* Build Python fundamentals
-* Practice Linux daily
-* Learn Bash scripting
-* Learn Docker
-* Learn CI/CD basics
-* Study security fundamentals for DevOps and AppSec
+- работать с командной строкой Linux;
+- создавать и запускать Bash-скрипты;
+- писать небольшие Python-программы;
+- использовать словари, списки, функции и файлы;
+- создавать CLI-приложения;
+- работать с `argparse`;
+- сохранять данные в JSON;
+- писать тесты через `pytest`;
+- использовать Git, GitHub, commit, branch, push и issue;
+- читать ошибки и пошагово отлаживать код.
 
-## Status
+## План развития
 
-I am currently building my foundation step by step through practical projects.
+- укрепить базу Python;
+- продолжать практику Linux и Bash;
+- изучить сети;
+- изучить Docker;
+- освоить основы CI/CD;
+- развивать навыки системного администрирования;
+- изучать основы DevOps и AppSec.
+
+## Статус
+
+Открыт к стажировкам и стартовым техническим позициям в IT без требования коммерческого опыта.
+
+Рассматриваю направления:
+
+- стажёр-тестировщик;
+- техническая поддержка;
+- младший системный администратор;
+- специалист сопровождения;
+- другие смежные стартовые позиции.
+
+Продолжаю ежедневно развивать навыки через практические задачи и учебные проекты.

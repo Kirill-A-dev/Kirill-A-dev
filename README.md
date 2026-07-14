@@ -15,6 +15,7 @@ My current goal is to build strong fundamentals and get my first Junior DevOps p
 ## Learning projects
 
 * [python-fundamentals](https://github.com/Kirill-A-dev/python-fundamentals)
+* [linux-labs](https://github.com/Kirill-A-dev/linux-labs)
 
 ## Roadmap
 
